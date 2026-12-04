@@ -2,7 +2,8 @@
 
 Welcome to my repository of verified certifications and technical foundations in **Python programming**, **Data Science**, **Computer Science**, and **Linux/CLI environments**.
 
-📄 **Full Verified Document:** [View Certificates.pdf](./Certificates.pdf)
+📄 **Full Verified Document:** [View Certificates.pdf](./Certificates%20.pdf)
+
 
 ---
 
@@ -22,4 +23,5 @@ Welcome to my repository of verified certifications and technical foundations in
 
 ### 📫 Contact & Links
 * **GitHub:** [://github.com](https://://github.com)
+* 
 * **Location / Time Zone:** Beirut, Lebanon 
